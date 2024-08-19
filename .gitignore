@@ -132,7 +132,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -181,3 +180,5 @@ migrations/
 nject_staging.sh
 /.env.backup
 .env.deploy
+config.bat
+node_modules
