@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.7](https://github.com/SapeleD3/test_release_please/compare/staging-v1.3.6...staging-v1.3.7) (2026-12-08)
+
+
+### Bug Fixes
+
+* install latest ([5a085a8](https://github.com/SapeleD3/test_release_please/commit/5a085a80339df2c236e8c391e892dfa388db3974))
+
 ## [1.3.6](https://github.com/SapeleD3/test_release_please/compare/staging-v1.3.5...staging-v1.3.6) (2024-08-07)
 
 
